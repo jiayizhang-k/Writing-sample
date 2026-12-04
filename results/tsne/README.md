@@ -1,14 +1,18 @@
-# t-SNE Word Maps
+# t-SNE Word Maps (Figures S1–S2, Table S1)
 
 These two maps and their keyword tables accompany footnote 3 of the paper (section "Mapping the Reviews"). They were the first, exploratory step of the analysis: they suggested the themes that later guided the seed dictionary (Appendix Table A1) and the close reading.
 
-**How to read them.** Each point is a word. Words that are used in the same paragraphs of the 306 long reviews (1,989 paragraphs) sit close together (t-SNE, perplexity 20; van der Maaten and Hinton 2008). Colors and shapes mark five k-means clusters, computed separately for each map, so cluster numbers do not correspond between the two maps. Nearness *within* a cluster is meaningful; distances *between* clusters are not. Words are shown in English; the tables give the Chinese originals.
+The same figures and table, formatted as in the paper, are in the [online supplement (PDF)](../../supplement/Blue_Kite_Online_Supplement.pdf).
+
+**How to read them.** Each point is a word. Words that are used in the same paragraphs of the 306 long reviews (1,989 paragraphs) sit close together (t-SNE, perplexity 20; van der Maaten and Hinton 2008). Colors and shapes mark five k-means clusters, computed separately for each map, so cluster numbers do not correspond between the two figures. Nearness *within* a cluster is meaningful; distances *between* clusters are not. Words are shown in English; the tables give the Chinese originals.
 
 In both maps, terms for family relationships (Mother, Father, Stepfather, Husband) sit close to terms for the political campaigns (Rightist, Red Guards, Criticize and Denounce).
 
-## Map 1. The 80 most frequent words
+## Figure S1. The 80 most frequent words
 
 ![t-SNE map of the 80 most frequent words](fig_tsne_freq.png)
+
+**Table S1, Panel A.** Top terms by cluster
 
 | Cluster | Label | Top terms | Other key terms |
 |---|---|---|---|
@@ -18,9 +22,11 @@ In both maps, terms for family relationships (Mother, Father, Stepfather, Husban
 | 4 | The Fathers and the Campaigns | Tietou (铁头), Campaign (运动), Cultural Revolution (文革), Mom (妈妈), Stepfather (继父), Father (父亲), Dad (爸爸), Uncle (叔叔), Rightist (右派), Criticize and Denounce (批斗) | Red Guards (红卫兵), Revolution (革命), The Party (党), Counterrevolutionary (反革命), Rectification (整风) |
 | 5 | Shujuan, Her Son, and Her Husbands | Mother (母亲), Shujuan (树娟), Fate (命运), Crow (乌鸦), Character (人物), Husband (丈夫), Home (家), Son (儿子), Shaolong (少龙), Mother and Son (母子) | — |
 
-## Map 2. The 80 most distinctive words (TF-IDF)
+## Figure S2. The 80 most distinctive words (TF-IDF)
 
 ![t-SNE map of the 80 most distinctive words by TF-IDF](fig_tsne_tfidf.png)
+
+**Table S1, Panel B.** Top terms by cluster
 
 | Cluster | Label | Top terms | Other key terms |
 |---|---|---|---|
@@ -32,7 +38,7 @@ In both maps, terms for family relationships (Mother, Father, Stepfather, Husban
 
 ## Notes
 
-- **Top terms** are the ten highest-weighted words in each cluster (by frequency in Map 1, by TF-IDF weight in Map 2). **Other key terms** are campaign, ban, and gender words and words left unseeded in the seeded model that also fall in the cluster.
+- **Top terms** are the ten highest-weighted words in each cluster (by frequency in Figure S1, by TF-IDF weight in Figure S2). **Other key terms** are campaign, ban, and gender words and words left unseeded in the seeded model that also fall in the cluster.
 - Cluster labels are my own summaries of each cluster's vocabulary.
 - 自然 ("Natural") often appears in 三年自然灾害, "the three years of natural disasters," the official term for the 1959–61 famine; elsewhere it means "naturally" or "nature."
 - English labels come from [`code/tsne_glossary.csv`](../../code/tsne_glossary.csv). The maps are produced by section 7 of [`code/blue_kite_analysis.Rmd`](../../code/blue_kite_analysis.Rmd); the data files are in [`tsne_cluster_terms.csv`](tsne_cluster_terms.csv).

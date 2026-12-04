@@ -1,4 +1,6 @@
-# Responsibility coding: codebook and counts
+# Responsibility coding: codebook and counts (Table S3)
+
+Accompanies footnote 1 and the section "Assigning Responsibility." A formatted version is Table S3 in the [online supplement (PDF)](../supplement/Blue_Kite_Online_Supplement.pdf).
 
 **Selection.** Long reviews (of 306) containing at least one word for blame or for an agent, such as 责任 (responsibility), 是谁 (who), 领袖 (leader), 毛泽东 (Mao Zedong), and 人为 (man-made): 75 reviews, 74 distinct texts (near-duplicates by one author counted once).
 

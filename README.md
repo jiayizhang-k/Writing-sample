@@ -6,39 +6,42 @@ Online materials for my writing sample, "Bitterness without Sweetness: Making Se
 
 ## Start here
 
+- **Online supplement (PDF)** → [`supplement/Blue_Kite_Online_Supplement.pdf`](supplement/Blue_Kite_Online_Supplement.pdf): Figures S1–S2 and Tables S1–S3, formatted as in the paper.
 - **Figure 1, interactive** → [Open the topic map](https://jiayizhang-k.github.io/Writing-sample/results/LDAvis_seeded_en.html). Hover over a circle to see the words that define a topic, or over a word to see which topics use it. Words appear in English and Chinese ([English only](https://jiayizhang-k.github.io/Writing-sample/results/LDAvis_seeded_en.html?lang=en) · [Chinese only](https://jiayizhang-k.github.io/Writing-sample/results/LDAvis_seeded_en.html?lang=zh)).
-- **The two t-SNE word maps and their keyword tables** (footnote 3) → [`results/tsne/`](results/tsne/)
-- **Responsibility codebook** (footnote 1) → [`hand_coding/responsibility_codebook.md`](hand_coding/responsibility_codebook.md)
+- **The two t-SNE word maps and their keyword tables** (footnote 3; Figures S1–S2, Table S1) → [`results/tsne/`](results/tsne/)
+- **Responsibility coding** (footnote 1; Table S3) → [`hand_coding/responsibility_codebook.md`](hand_coding/responsibility_codebook.md)
 - **Full analysis code** → [`code/blue_kite_analysis.Rmd`](code/blue_kite_analysis.Rmd)
 
 ## Paper ↔ repository
 
-| In the paper | Online material |
-|---|---|
-| Data and Methods, footnote 1: responsibility coding (74 long reviews) | [`hand_coding/responsibility_codebook.md`](hand_coding/responsibility_codebook.md) |
-| Mapping the Reviews, footnote 3: two t-SNE word maps | [`results/tsne/`](results/tsne/): both maps with keyword tables |
-| Table 1: unsupervised LDA (eight topics) | [`results/topic_models/lda_summary.csv`](results/topic_models/lda_summary.csv); choice of k: [`k_selection.csv`](results/topic_models/k_selection.csv) |
-| Figure 1: intertopic distance map (seeded LDA) | [Interactive map](https://jiayizhang-k.github.io/Writing-sample/results/LDAvis_seeded_en.html) ([`results/LDAvis_seeded_en.html`](results/LDAvis_seeded_en.html)); Chinese original: [`results/LDAvis_seeded_standalone.html`](results/LDAvis_seeded_standalone.html) |
-| Appendix Table A1: seed dictionary | [`results/topic_models/seed_paragraph_counts.csv`](results/topic_models/seed_paragraph_counts.csv) (paragraphs containing each seed word) |
-| Appendix Table A2: seeded LDA topics, share and stability | [`stability_seeded_topics.csv`](results/topic_models/stability_seeded_topics.csv), [`seeded_topic_prevalence.csv`](results/topic_models/seeded_topic_prevalence.csv) |
-| Explaining Misfortune: where unseeded words (母亲, 丈夫, 树娟) land | [`results/topic_models/stability_word_landing.csv`](results/topic_models/stability_word_landing.csv) |
-| Explaining Misfortune: the Gender test topic | [`gender_topic_words.csv`](results/topic_models/gender_topic_words.csv); robustness checks: [`robustness.csv`](results/topic_models/robustness.csv) |
-| Explaining Misfortune: *kefu* (克夫) | [`hand_coding/kefu_codebook.md`](hand_coding/kefu_codebook.md) |
+| In the paper | Online supplement | Repository file |
+|---|---|---|
+| Data and Methods, footnote 1: responsibility coding (74 long reviews) | Table S3 | [`hand_coding/responsibility_codebook.md`](hand_coding/responsibility_codebook.md) |
+| Mapping the Reviews, footnote 3: two t-SNE word maps and keyword tables | Figures S1–S2, Table S1 | [`results/tsne/`](results/tsne/): both maps with keyword tables |
+| Table 1: unsupervised LDA (eight topics) | — | [`results/topic_models/lda_summary.csv`](results/topic_models/lda_summary.csv); choice of k: [`k_selection.csv`](results/topic_models/k_selection.csv) |
+| Figure 1: intertopic distance map (seeded LDA) | — | [Interactive map](https://jiayizhang-k.github.io/Writing-sample/results/LDAvis_seeded_en.html) ([`results/LDAvis_seeded_en.html`](results/LDAvis_seeded_en.html)); Chinese original: [`results/LDAvis_seeded_standalone.html`](results/LDAvis_seeded_standalone.html) |
+| Appendix Table A1: seed dictionary | — | [`results/topic_models/seed_paragraph_counts.csv`](results/topic_models/seed_paragraph_counts.csv) (paragraphs containing each seed word) |
+| Appendix Table A2: seeded LDA topics, share and stability | — | [`stability_seeded_topics.csv`](results/topic_models/stability_seeded_topics.csv), [`seeded_topic_prevalence.csv`](results/topic_models/seeded_topic_prevalence.csv) |
+| Explaining Misfortune: where unseeded words (母亲, 丈夫, 树娟) land | — | [`results/topic_models/stability_word_landing.csv`](results/topic_models/stability_word_landing.csv) |
+| Explaining Misfortune: the Gender test topic | — | [`gender_topic_words.csv`](results/topic_models/gender_topic_words.csv); robustness checks: [`robustness.csv`](results/topic_models/robustness.csv) |
+| Explaining Misfortune: *kefu* (克夫) | Table S2 | [`hand_coding/kefu_codebook.md`](hand_coding/kefu_codebook.md) |
 
 ## Repository layout
 
 ```
 README.md                         this guide
+supplement/
+  Blue_Kite_Online_Supplement.pdf Figures S1–S2, Tables S1–S3
 code/
   blue_kite_analysis.Rmd          full R analysis (cleaning → t-SNE → LDA → seeded LDA → LDAvis)
   tsne_glossary.csv               English labels for the t-SNE maps
 hand_coding/
-  responsibility_codebook.md      codebook and counts (footnote 1)
-  kefu_codebook.md                codebook and counts for the folk label kefu
+  responsibility_codebook.md      codebook and counts (Table S3)
+  kefu_codebook.md                codebook, counts, and texts for the folk label kefu (Table S2)
 results/
   LDAvis_seeded_en.html           Figure 1, interactive (bilingual)
   LDAvis_seeded_standalone.html   Figure 1, Chinese original
-  tsne/                           t-SNE word maps and keyword tables (footnote 3)
+  tsne/                           t-SNE word maps and keyword tables (Figures S1–S2, Table S1)
   topic_models/                   tables behind Table 1, Tables A1–A2, and the robustness checks
 ```
 
@@ -57,7 +60,7 @@ Computational methods are used to guide close reading, not to replace it.
 All analysis code is in [`code/blue_kite_analysis.Rmd`](code/blue_kite_analysis.Rmd) (R Markdown, R ≥ 4.5). Package versions are printed at the end of the file.
 
 | Section | Contents |
-|---|---|
+|---|---|---|
 | 0–2 | Packages; loading and cleaning; tokenization and stopwords |
 | 3–6 | Word counts and collocates; export of *kefu* passages for hand coding; paragraph corpus |
 | 7 | t-SNE word maps |
@@ -71,7 +74,7 @@ All results come from one final run. An earlier full run produced byte-for-byte 
 
 ## Data and privacy
 
-306 long reviews (2005–2026) and 1,079 short comments from Douban, collected with [douban-reception-scraper](https://github.com/jiayizhang-k/douban-reception-scraper). **Review texts are not redistributed.** Many reviews discuss politically sensitive history, so the raw texts, user information, and review-level hand codes are kept private to protect reviewers. Reviews quoted in the paper are identified by their Douban review IDs. No file in this repository contains review text.
+306 long reviews (2005–2026) and 1,079 short comments from Douban, collected with [douban-reception-scraper](https://github.com/jiayizhang-k/douban-reception-scraper). **Review texts are not redistributed.** Many reviews discuss politically sensitive history, so the raw texts, user information, and review-level hand codes are kept private to protect reviewers. Reviews quoted in the paper are identified by their Douban review IDs. Apart from the short excerpts in Table S2, which are given without review IDs, no file in this repository contains review text.
 
 ## Author
 
