@@ -76,7 +76,7 @@ All results come from one final run. An earlier full run produced byte-for-byte 
 
 ## Data and privacy
 
-306 long reviews (2005–2026) and 1,079 short comments from Douban, collected with [douban-reception-scraper](https://github.com/jiayizhang-k/douban-reception-scraper). **Review texts are not redistributed.** Many reviews discuss politically sensitive history, so the raw texts, user information, and review-level hand codes are kept private to protect reviewers. Reviews quoted in the paper are identified by their Douban review IDs. Apart from the short excerpts in Table S2, which are given without review IDs, no file in this repository contains review text.
+306 long reviews (2005–2026) and 1,079 short comments from [the film's Douban page](https://movie.douban.com/subject/1303967/) (in Chinese), collected with [douban-reception-scraper](https://github.com/jiayizhang-k/douban-reception-scraper). **Review texts are not redistributed.** Many reviews discuss politically sensitive history, so the raw texts, user information, and review-level hand codes are kept private to protect reviewers. Reviews quoted in the paper are identified by their Douban review IDs. Apart from the short excerpts in Table S2, which are given without review IDs, no file in this repository contains review text.
 
 ## Author
 
