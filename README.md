@@ -101,7 +101,7 @@ results/
 
 ## Data and privacy
 
-306 long reviews (2005–2026) and 1,079 short comments from the film's Douban page (film ID 1303967; Douban shows the page only to logged-in users), collected with [douban-reception-scraper](https://github.com/jiayizhang-k/douban-reception-scraper). **Review texts are not redistributed.** Many reviews discuss politically sensitive history, so the raw texts, user information, and review-level hand codes are kept private to protect reviewers. Reviews quoted in the paper are identified by their Douban review IDs. Apart from the short excerpts in Table S2, which are given without review IDs, no file in this repository contains review text.
+306 long reviews (2005–2026) and 1,079 short comments from the film's Douban page (film ID 1303967; Douban shows the page only to logged-in users), collected with [douban-reception-scraper](https://github.com/jiayizhang-k/douban-reception-scraper). **Review texts are not redistributed.** Many reviews discuss politically sensitive history, so the raw texts, user information, and the review-level responsibility codes are kept private to protect reviewers. Reviews quoted in the paper are identified by their Douban review IDs. Apart from the short excerpts in Table S2, which are given without review IDs, no file in this repository contains review text.
 
 ## Author
 
