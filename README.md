@@ -16,16 +16,16 @@ The paper is titled "Bitterness without Sweetness: Making Sense of China's Revol
 
 ## Paper ↔ repository
 
-| In the paper | Online supplement | Repository file |
+| In the paper | Where to see it | Repository file |
 |---|---|---|
 | Data and Methods, footnote 1: responsibility coding (74 long reviews) | Table S3 | [`hand_coding/responsibility_codebook.md`](hand_coding/responsibility_codebook.md) |
 | Mapping the Reviews, footnote 3: two t-SNE word maps and keyword tables | Figures S1–S2, Table S1 | [`results/tsne/`](results/tsne/): both maps with keyword tables |
-| Table 1: unsupervised LDA (eight topics) | — | [`results/topic_models/lda_summary.csv`](results/topic_models/lda_summary.csv); choice of k: [`k_selection.csv`](results/topic_models/k_selection.csv) |
-| Figure 1: intertopic distance map (seeded LDA) | — | [Interactive map](https://jiayizhang-k.github.io/Writing-sample/results/LDAvis_seeded_en.html) ([`results/LDAvis_seeded_en.html`](results/LDAvis_seeded_en.html)); Chinese original: [`results/LDAvis_seeded_standalone.html`](results/LDAvis_seeded_standalone.html) |
-| Appendix Table A1: seed dictionary | — | [`results/topic_models/seed_paragraph_counts.csv`](results/topic_models/seed_paragraph_counts.csv) (paragraphs containing each seed word) |
-| Appendix Table A2: seeded LDA topics, share and stability | — | [`stability_seeded_topics.csv`](results/topic_models/stability_seeded_topics.csv), [`seeded_topic_prevalence.csv`](results/topic_models/seeded_topic_prevalence.csv) |
-| Explaining Misfortune: where unseeded words (母亲, 丈夫, 树娟) land | — | [`results/topic_models/stability_word_landing.csv`](results/topic_models/stability_word_landing.csv) |
-| Explaining Misfortune: the Gender test topic | — | [`gender_topic_words.csv`](results/topic_models/gender_topic_words.csv); robustness checks: [`robustness.csv`](results/topic_models/robustness.csv) |
+| Table 1: unsupervised LDA (eight topics) | In the paper | [`results/topic_models/lda_summary.csv`](results/topic_models/lda_summary.csv); choice of k: [`k_selection.csv`](results/topic_models/k_selection.csv) |
+| Figure 1: intertopic distance map (seeded LDA) | In the paper; interactive version online | [Interactive map](https://jiayizhang-k.github.io/Writing-sample/results/LDAvis_seeded_en.html) ([`results/LDAvis_seeded_en.html`](results/LDAvis_seeded_en.html)); Chinese original: [`results/LDAvis_seeded_standalone.html`](results/LDAvis_seeded_standalone.html) |
+| Appendix Table A1: seed dictionary | In the paper | [`results/topic_models/seed_paragraph_counts.csv`](results/topic_models/seed_paragraph_counts.csv) (paragraphs containing each seed word) |
+| Appendix Table A2: seeded LDA topics, share and stability | In the paper | [`stability_seeded_topics.csv`](results/topic_models/stability_seeded_topics.csv), [`seeded_topic_prevalence.csv`](results/topic_models/seeded_topic_prevalence.csv) |
+| Explaining Misfortune: where unseeded words (母亲, 丈夫, 树娟) land | Discussed in the text | [`results/topic_models/stability_word_landing.csv`](results/topic_models/stability_word_landing.csv) |
+| Explaining Misfortune: the Gender test topic | Discussed in the text | [`gender_topic_words.csv`](results/topic_models/gender_topic_words.csv); robustness checks: [`robustness.csv`](results/topic_models/robustness.csv) |
 | Explaining Misfortune: *kefu* (克夫) | Table S2 | [`hand_coding/kefu_codebook.md`](hand_coding/kefu_codebook.md) |
 
 ## Repository layout
