@@ -1,6 +1,8 @@
 # Writing Sample: Douban Reviews of *The Blue Kite*
 
-Online materials for my writing sample, "Bitterness without Sweetness: Making Sense of China's Revolutionary Past in Social Media Reviews of *The Blue Kite*." The paper studies how viewers on Douban interpret *The Blue Kite* (蓝风筝, dir. Tian Zhuangzhuang, 1993), a film banned in mainland China that follows one family through the Anti-Rightist Campaign, the Great Leap Forward, and the Cultural Revolution.
+Thanks for stopping by and taking a look! This is the companion to my writing sample on how viewers on Douban make sense of *The Blue Kite*. The paper is mostly close reading of what viewers wrote. The materials here helped me see the bigger patterns in how people talk about the film, and they show how I found my way to the reviews I read closely to understand those patterns. Feel free to look around, and I'm always happy to hear questions or thoughts.
+
+The paper, "Bitterness without Sweetness: Making Sense of China's Revolutionary Past in Social Media Reviews of *The Blue Kite*," studies how viewers on Douban interpret *The Blue Kite* (蓝风筝, dir. Tian Zhuangzhuang, 1993), a film banned in mainland China that follows one family through the Anti-Rightist Campaign, the Great Leap Forward, and the Cultural Revolution.
 
 **Research question.** How do viewers make sense of suffering brought about by the very revolution that promised to end it, and how do they explain its causes and assign responsibility?
 
