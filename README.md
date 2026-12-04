@@ -1,8 +1,8 @@
 # Writing Sample: Douban Reviews of *The Blue Kite*
 
-Thanks for stopping by and taking a look! This is the companion to my writing sample on how viewers on Douban make sense of *The Blue Kite* (蓝风筝, dir. Tian Zhuangzhuang, 1993). The paper is mostly close reading of what viewers wrote. The materials here helped me see the bigger patterns in how people talk about the film, and they show how I found my way to the reviews I read closely to understand those patterns. Feel free to look around, and I'm always happy to hear questions or thoughts.
+Thanks for stopping by and taking a look! This is the companion to my writing sample on how viewers on Douban make sense of [*The Blue Kite*](https://www.kanopy.com/en/product/blue-kite) (蓝风筝, dir. Tian Zhuangzhuang, 1993). The paper is mostly close reading of what viewers wrote. The materials here helped me see the bigger patterns in how people talk about the film, and they show how I found my way to the reviews I read closely to understand those patterns. Feel free to look around, and I'm always happy to hear questions or thoughts.
 
-The paper is titled "Bitterness without Sweetness: Making Sense of China's Revolutionary Past in Social Media Reviews of *The Blue Kite*." The film, banned in mainland China, follows one family through the Anti-Rightist Campaign, the Great Leap Forward, and the Cultural Revolution.
+The paper is titled "Bitterness without Sweetness: Making Sense of China's Revolutionary Past in Social Media Reviews of *The Blue Kite*." The film, banned in mainland China, follows one family through the Anti-Rightist Campaign, the Great Leap Forward, and the Cultural Revolution. It is available to stream on [Kanopy](https://www.kanopy.com/en/product/blue-kite) with most university library logins.
 
 **Research question.** How do viewers make sense of suffering brought about by the very revolution that promised to end it, and how do they explain its causes and assign responsibility?
 
