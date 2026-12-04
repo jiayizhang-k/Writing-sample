@@ -1,6 +1,6 @@
 # *The Blue Kite* on Douban: Writing Sample Materials
 
-Thanks for stopping by and taking a look! This is the companion to my writing sample on how viewers on Douban make sense of [*The Blue Kite*](https://www.kanopy.com/en/product/blue-kite) (蓝风筝, dir. Tian Zhuangzhuang, 1993). It follows an earlier study with Chandler Rosenberger on reviews of *Farewell My Concubine* and *To Live* ([Zhang and Rosenberger 2026](https://doi.org/10.1007/s10767-026-09590-4)). *The Blue Kite* is a harder case: the film ends without any promise that its losses will be redeemed.
+Thanks for stopping by and taking a look! This is the companion to my writing sample on how viewers on Douban make sense of [*The Blue Kite*](https://www.kanopy.com/en/product/blue-kite) (蓝风筝, dir. Tian Zhuangzhuang, 1993).
 
 The paper is mostly close reading of what viewers wrote. The materials here helped me see the bigger patterns in how people talk about the film, and they show how I found my way to the reviews I read closely to understand those patterns. Feel free to look around, and I'm always happy to hear questions or thoughts.
 
@@ -18,6 +18,8 @@ The paper is mostly close reading of what viewers wrote. The materials here help
 ## About the paper
 
 **"Bitterness without Sweetness: Making Sense of China's Revolutionary Past in Social Media Reviews of *The Blue Kite*."** The film, banned in mainland China, follows one family through the Anti-Rightist Campaign, the Great Leap Forward, and the Cultural Revolution. It is available to stream on [Kanopy](https://www.kanopy.com/en/product/blue-kite) with most university library logins.
+
+The paper builds on an earlier study of reviews of *Farewell My Concubine* and *To Live*, co-authored with Chandler Rosenberger ([Zhang and Rosenberger 2026](https://doi.org/10.1007/s10767-026-09590-4)), and turns to a harder case: *The Blue Kite* ends without any promise that its losses will be redeemed.
 
 **Research question.** How do viewers make sense of suffering brought about by the very revolution that promised to end it, and how do they explain its causes and assign responsibility?
 
