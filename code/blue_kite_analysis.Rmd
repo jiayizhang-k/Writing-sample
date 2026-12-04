@@ -432,15 +432,16 @@ tsne_plot(term_tfidf[top_tfidf, ], "t-SNE: top 80 terms by TF-IDF", 2,
           out_csv = file.path(out_dir, "tsne_tfidf_clusters.csv"))
 ```
 
-## Static figures for the paper
+## Static figures for the online repository
 
 The interactive maps above are for exploring. This chunk draws print-ready
 versions and saves them as 300-dpi PNGs (`fig_tsne_freq.png` and
-`fig_tsne_tfidf.png` in this run's folder) to paste into the paper. They are drawn from the
+`fig_tsne_tfidf.png` in this run's folder). The paper mentions the two maps
+in a footnote; they and their keyword tables are published in the repository
+(`results/tsne/`), not printed in the paper. They are drawn from the
 saved cluster CSVs, so the layout and clusters are exactly the same as above
 and in the cluster tables. Labels are pushed apart so they do not overlap.
-Set `show_titles` to FALSE to drop the titles inside the images (in the paper
-the title can go in the figure caption instead).
+Set `show_titles` to FALSE to drop the titles inside the images (the title can go in the caption instead).
 
 To show cluster names instead of numbers, fill in `freq_names` and
 `tfidf_names` and rerun **this chunk only** (no need to rerun the t-SNE).
@@ -868,7 +869,7 @@ if (interactive()) {
 
 # 9. Seeded LDA with clean seeds
 
-The dictionary locked on October 16, 2026 (Appendix Table A3 in the paper).
+The dictionary locked on October 16, 2026 (Appendix Table A1 in the paper).
 
 - **Seed rule.** A word seeds a topic only if (1) it lands mainly in the
   matching unsupervised topic (section 8), (2) it appears in at least 10
@@ -888,7 +889,7 @@ The dictionary locked on October 16, 2026 (Appendix Table A3 in the paper).
 
 ```{r seeds}
 # Seed words for each theme (each word appears in only one topic).
-# Order follows Appendix Table A3: kinship, history, the film, then the test topic.
+# Order follows Appendix Table A1: kinship, history, the film, then the test topic.
 seeds <- dictionary(list(
   parents_child        = c("孩子", "儿子", "父亲"),
   political_campaigns  = c("文革", "运动", "右派", "反右", "批斗", "红卫兵",
@@ -921,7 +922,7 @@ missing_seeds <- setdiff(seed_words, featnames(dfmat))
 if (length(missing_seeds)) cat("Seed words not in the vocabulary (ignored):",
                                paste(missing_seeds, collapse = " "), "\n")
 
-# Paragraphs containing each seed (for the Table A3 note; the rule is >= 10)
+# Paragraphs containing each seed (for the Table A1 note; the rule is >= 10)
 seed_counts <- tibble(topic = rep(names(seeds), lengths(as.list(seeds))),
                       word = seed_words,
                       paragraphs = as.integer(docfreq(dfmat)[seed_words]))
