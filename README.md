@@ -19,7 +19,7 @@ The paper is mostly close reading of what viewers wrote. The materials here help
 
 **"Bitterness without Sweetness: Making Sense of China's Revolutionary Past in Social Media Reviews of *The Blue Kite*."** The film, banned in mainland China, follows one family through the Anti-Rightist Campaign, the Great Leap Forward, and the Cultural Revolution. It is available to stream on [Kanopy](https://www.kanopy.com/en/product/blue-kite) with most university library logins.
 
-The paper builds on an earlier study of reviews of *Farewell My Concubine* and *To Live*, co-authored with Chandler Rosenberger ([Zhang and Rosenberger 2026](https://doi.org/10.1007/s10767-026-09590-4)), and turns to a harder case: *The Blue Kite* ends without any promise that its losses will be redeemed.
+The paper builds on an earlier study of reviews of *Farewell My Concubine* and *To Live*, co-authored with Chandler Rosenberger ([Zhang and Rosenberger 2026](https://doi.org/10.1007/s10767-026-09590-4)), and turns to a more difficult case: *The Blue Kite* ends without any promise that its losses will be redeemed.
 
 **Research question.** How do viewers make sense of suffering brought about by the very revolution that promised to end it, and how do they explain its causes and assign responsibility?
 
