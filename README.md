@@ -21,7 +21,7 @@ The paper is mostly close reading of what viewers wrote. The materials here help
 
 The paper builds on an earlier study of reviews of *Farewell My Concubine* and *To Live*, co-authored with Chandler Rosenberger ([Zhang and Rosenberger 2026](https://doi.org/10.1007/s10767-026-09590-4)), and turns to a more difficult case: *The Blue Kite* ends without any promise that its losses will be redeemed.
 
-**Research question.** How do viewers make sense of suffering brought about by the very revolution that promised to end it, and how do they explain its causes and assign responsibility?
+**Research questions.** How do people make sense of suffering brought about by the very revolution that promised to end it? What explanations do viewers find for this suffering, and how important is figuring out who was responsible in their attempts to come to terms with the past?
 
 ## More detail
 
