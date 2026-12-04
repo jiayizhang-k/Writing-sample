@@ -448,6 +448,16 @@ To show cluster names instead of numbers, fill in `freq_names` and
 `label_lang` switches the word labels between English, Chinese, or both.
 
 ```{r tsne-static, fig.width=7.5, fig.height=4.4, dev="ragg_png"}
+# This chunk can be run on its own (green arrow) in a fresh R session, to redraw
+# the figures without rerunning the t-SNE. It then reads the cluster files from
+# the most recent run folder in r_output/.
+library(tidyverse)
+library(ggrepel)
+if (!exists("out_dir")) {
+  out_dir <- tail(sort(grep("/run_", list.dirs("r_output", recursive = FALSE), value = TRUE)), 1)
+}
+cat("Reading the cluster files from, and saving the figures to:", out_dir, "\n")
+
 # A Chinese font that exists on this computer (the first one found is used)
 fig_font <- intersect(c("PingFang SC", "Hiragino Sans GB", "Songti SC", "STHeiti"),
                       systemfonts::system_fonts()$family)[1]
@@ -488,6 +498,8 @@ tsne_static <- function(csv, names, out_png, title = NULL) {
     geom_text_repel(aes(label = label), family = fig_font,
                     size = if (label_lang == "both") 2.6 else 3, lineheight = 0.9,
                     max.overlaps = Inf,          # show every word
+                    force = 2,                   # push overlapping labels apart harder
+                    max.time = 5, max.iter = 1e5, # and give the layout more time to settle
                     box.padding = 0.25, point.padding = 0.15,
                     min.segment.length = 0.3, segment.size = 0.2,
                     seed = 1, show.legend = FALSE) +
